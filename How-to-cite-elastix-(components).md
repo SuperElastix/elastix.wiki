@@ -8,7 +8,7 @@ If you use `elastix` anywhere we would appreciate if you cite the following arti
 
 ## `elastix` components ##
 
-Some of the `elastix` components were published in scientific journals. If you are using them, here you can find the appropriate citation:
+Many of the `elastix` components were published in scientific journals. If you are using them, here you can find the appropriate citation:
 
 <table>
 <tr><th><code>elastix</code> setting</th><th>Citation</th><tr>
