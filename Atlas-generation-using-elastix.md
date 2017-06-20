@@ -37,13 +37,13 @@ The white spheres are contained in the population data set. The blue sphere repr
 * SimpleITK: v0.6.1 (optional)
 
 Parameter files:
-* [parameters_sphere_affine.txt](/images/atlas/atlas_parameters_sphere_affine.txt)
-* [parameters_sphere_nonrigid.txt](/images/atlas/atlas_parameters_sphere_nonrigid.txt)
-* [parameters_sphere_inverse.txt](/images/atlas/atlas_parameters_sphere_inverse.txt)
+* [parameters_sphere_affine.txt](../images/atlas/atlas_parameters_sphere_affine.txt)
+* [parameters_sphere_nonrigid.txt](../images/atlas/atlas_parameters_sphere_nonrigid.txt)
+* [parameters_sphere_inverse.txt](../images/atlas/atlas_parameters_sphere_inverse.txt)
 
 Demonstration scripts:
-* [atlas_register-population-spheres-demo.py](/images/atlas/atlas_register-population-spheres-demo.py)
-* [atlas_register-subject-spheres-demo.py](/images/atlas/atlas_register-subject-spheres-demo.py)
+* [atlas_register-population-spheres-demo.py](../images/atlas/atlas_register-population-spheres-demo.py)
+* [atlas_register-subject-spheres-demo.py](../images/atlas/atlas_register-subject-spheres-demo.py)
 * sphere data to be found in images/atlas when cloning the wiki
 
 Command line call for Python script - subject-based registration:
