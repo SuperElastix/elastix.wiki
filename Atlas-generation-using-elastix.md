@@ -27,7 +27,7 @@ The synthetic data consists of six scalar (binary) volumes, each containing a sp
 Each volume contains 64<sup>3</sup> voxels of size 1 mm<sup>3</sup> with an identity basis.
 The data is contained in the demonstration package.
 
-<img src="https://github.com/SuperElastix/elastix/wiki/images/atlas-250px-Register_sphere_example.png" alt="Spheres atlas example1"><br>
+<img src="https://github.com/SuperElastix/elastix/wiki/images/atlas/atlas-250px-Register_sphere_example.png" alt="Spheres atlas example"><br>
 The white spheres are contained in the population data set. The blue sphere represents the generated average, or atlas, sphere.
 
 ## Registration settings ##
@@ -37,13 +37,15 @@ The white spheres are contained in the population data set. The blue sphere repr
 * SimpleITK: v0.6.1 (optional)
 
 Parameter files:
-* [parameters_sphere_affine.txt](/images/atlas_parameters_sphere_affine.txt)
-* [parameters_sphere_nonrigid.txt](/images/atlas_parameters_sphere_nonrigid.txt)
-* [parameters_sphere_inverse.txt](/images/atlas_parameters_sphere_inverse.txt)
+* [parameters_sphere_affine.txt](/images/atlas/atlas_parameters_sphere_affine.txt)
+* [parameters_sphere_nonrigid.txt](/images/atlas/atlas_parameters_sphere_nonrigid.txt)
+* [parameters_sphere_inverse.txt](/images/atlas/atlas_parameters_sphere_inverse.txt)
 
 Demonstration package (zip):
 
-* [[Media:register_spheres_atlas.zip]]
+* [atlas_register-population-spheres-demo.py](/images/atlas/atlas_register-population-spheres-demo.py)
+* [atlas_register-subject-spheres-demo.py](/images/atlas/atlas_register-subject-spheres-demo.py)
+* sphere data to be found in images/atlas when cloning the wiki
 
 Command line call for Python script - subject-based registration:
 ```python
