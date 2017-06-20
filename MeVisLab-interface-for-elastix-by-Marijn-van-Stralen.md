@@ -1,5 +1,3 @@
-# MeVisLab interface for `elastix` #
-
 A set of [MeVisLab](http://www.mevislab.de) modules have been created that provide an interface for `elastix`, at the commandline level. 
 
 ## Purpose ##
