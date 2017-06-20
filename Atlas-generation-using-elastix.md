@@ -41,20 +41,19 @@ Parameter files:
 * [parameters_sphere_nonrigid.txt](/images/atlas/atlas_parameters_sphere_nonrigid.txt)
 * [parameters_sphere_inverse.txt](/images/atlas/atlas_parameters_sphere_inverse.txt)
 
-Demonstration package (zip):
-
+Demonstration scripts:
 * [atlas_register-population-spheres-demo.py](/images/atlas/atlas_register-population-spheres-demo.py)
 * [atlas_register-subject-spheres-demo.py](/images/atlas/atlas_register-subject-spheres-demo.py)
 * sphere data to be found in images/atlas when cloning the wiki
 
 Command line call for Python script - subject-based registration:
 ```python
-python register-subject-spheres-demo.py
+python atlas-register-subject-spheres-demo.py
 ```
 
 Command line call for Python script - population-based registration:
 ```python
-python register-population-spheres-demo.py
+python atlas-register-population-spheres-demo.py
 ```
 
 ## References ##
