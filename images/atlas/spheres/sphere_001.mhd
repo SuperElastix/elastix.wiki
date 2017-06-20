@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 1344
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -31 -31 -31
+CenterOfRotation = 0 0 0
+ElementSpacing = 1 1 1
+DimSize = 64 64 64
+AnatomicalOrientation = ???
+ElementType = MET_FLOAT
+ElementDataFile = sphere_001.zraw
