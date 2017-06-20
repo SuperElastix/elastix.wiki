@@ -31,9 +31,14 @@ See the documentation of the modules itself, and their example networks, for mor
 
 These modules were developed by [Marijn van Stralen](http://www.isi.uu.nl/people/?marijn), Image Sciences Institute, UMC Utrecht, the Netherlands.
 
-[[ElastixMevislabNetwork.png]]
-![GitHub Logo](/images/ElastixMevislabNetwork.png)
-
-|An example MeVisLab network using the <tt>elastix</tt> modules.
-File:ElastixParameterFileGUI.png|A screenshot of the ElastixParameterFile user interface.
-</gallery>
+<table>
+<tr><th colspan="2">Sample gallery</th></tr>
+<tr>
+<td><img src="https://github.com/SuperElastix/elastix/wiki/images/ElastixMevislabNetwork.png" alt="MeVisLab network" width="300"></td>
+<td><img src="https://github.com/SuperElastix/elastix/wiki/images/ElastixParameterFileGUI.png" alt="MeVisLab GUI" width="300"></td>
+</tr>
+<tr>
+<td>An example MeVisLab network using the <tt>elastix</tt> modules</td>
+<td>A screenshot of the ElastixParameterFile user interface</td>
+</tr>
+</table>
