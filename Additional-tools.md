@@ -39,7 +39,7 @@ Contributions of users are very much welcomed!
 
 6. **Atlas generation example**  
   This example shows how to generate an atlas using non-rigid registration in `elastix`, based on artificial population data.  
-  The parameter files, python scripts, and data can be found on [[ Atlas_registration | the atlas generation example wiki page]].  
+  The parameter files, python scripts, and data can be found on the [atlas generation example wiki page](Atlas-generation-using-elastix).  
   Contributed by Roy van Pelt, Biomedical Image Analysis group, Eindhoven University of Technology, the Netherlands.
 
 7. **statismo-elastix**  
