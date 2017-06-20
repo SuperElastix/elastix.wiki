@@ -34,7 +34,7 @@ Contributions of users are very much welcomed!
 
 5. **MeVisLab interface**  
   https://github.com/MeVisLab/communitymodules  
-  A set of MeVisLab modules have been created for configuration and execution of `elastix` and `transformix` from within [MeVisLab](http://www.mevislab.de), see [[ MeVisLabInterface | MeVisLab interface wiki]].   
+  A set of MeVisLab modules have been created for configuration and execution of `elastix` and `transformix` from within [MeVisLab](http://www.mevislab.de), see the [MeVisLab interface wiki](MeVisLab-interface-for-elastix-by-Marijn-van-Stralen).   
   Contributed by Marijn van Stralen, Image Sciences Institute, UMC Utrecht, the Netherlands.
 
 6. **Atlas generation example**  
