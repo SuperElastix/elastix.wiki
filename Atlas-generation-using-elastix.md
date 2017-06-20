@@ -27,6 +27,7 @@ The synthetic data consists of six scalar (binary) volumes, each containing a sp
 Each volume contains 64<sup>3</sup> voxels of size 1 mm<sup>3</sup> with an identity basis.
 The data is contained in the demonstration package.
 
+![Spheres atlas example](raw.githubusercontent.com/SuperElastix/elastix/wiki/images/atlas-250px-Register_sphere_example.png)
 <img src="https://github.com/SuperElastix/elastix/wiki/images/atlas-250px-Register_sphere_example.png" alt="Spheres atlas example">
 The white spheres are contained in the population data set. The blue sphere represents the generated average, or atlas, sphere.
 
@@ -37,9 +38,9 @@ The white spheres are contained in the population data set. The blue sphere repr
 * SimpleITK: v0.6.1 (optional)
 
 Parameter files:
-* [[Media:parameters_sphere_affine.txt]]
-* [[Media:parameters_sphere_nonrigid.txt]]
-* [[Media:parameters_sphere_inverse.txt]]
+* [parameters_sphere_affine.txt](/images/atlas_parameters_sphere_affine.txt)
+* [parameters_sphere_affine.txt](/images/atlas_parameters_sphere_nonrigid.txt)
+* [parameters_sphere_affine.txt](/images/atlas_parameters_sphere_inverse.txt)
 
 Demonstration package (zip):
 
