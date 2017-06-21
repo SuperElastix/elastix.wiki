@@ -6,6 +6,31 @@ elastix is open source software, based on the well-known [Insight Segmentation a
 
 
 This wiki currently contains some random information that may be useful.
+We may want to move the website here.
+
+
+- Home
+- About
+  - What does elastix do (see also manual)
+  - How to use elastix (point to manual and SimpleElastix)
+  - Authors
+  - Acknowledgements
+  - How to cite elastix
+  - mailing list, project stats by blackduck
+- Downloads
+- News
+- FAQ
+- Legal stuff
+- Technical Documentation
+  - doxygen
+  - code structure
+  - software ecosystem (github, how to contribute, cdash nightly dashboard, Travis-CI)
+- Random stuff
+  - Additional tools
+    - Atlas generation
+    - MeVisLab interface
+  - Memory consumption transformix
+
 
 ### A list of papers that use or cite `elastix` ###
 
