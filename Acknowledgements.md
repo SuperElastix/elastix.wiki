@@ -9,3 +9,4 @@ Many other people have contributed to `elastix` though:
 * [Coert Metz](https://nl.linkedin.com/in/coertmetz) added support for 4D image registration. He also set up the previous wiki and the previous [SVN source code repository](https://svn.bigr.nl/elastix/).
 * [Keelin Murphy](http://www.infantcentre.ie/who-we-are/our-team/senior-researchers/dr-keelin-murphy), [Max Viergever](http://www.isi.uu.nl/People/max.html) and [Josien Pluim](http://www.isi.uu.nl/People/Josien/), our beloved co-authors on the `elastix` [journal paper](http://dx.doi.org/10.1109/TMI.2009.2035616).
 * Many other people from the [Image Sciences Institute](http://www.isi.uu.nl), [Biomedical Imaging Group Rotterdam](http://www.bigr.nl), and Leiden University Medical Center, [Division of Image Processing](http://www.lkeb.nl), who use the software, report bugs, etc.
+* The numerous people on the mailing list who stress-tested the software and reported issues, quirks, and improvements!
