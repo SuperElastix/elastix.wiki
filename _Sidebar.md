@@ -1,6 +1,6 @@
 * [Home](https://github.com/SuperElastix/elastix/wiki)
 * [Download](https://github.com/SuperElastix/elastix/releases)
-* [About]()
+* About
   * [What is `elastix`?](https://github.com/SuperElastix/elastix/wiki/What-is-elastix)
   * [Getting started]()
   * [A brief history of time](https://github.com/SuperElastix/elastix/wiki/A-brief-history-of-time)
