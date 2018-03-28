@@ -8,7 +8,7 @@
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * [Documentation]()
   * [manual](https://github.com/SuperElastix/elastix/releases/download/4.9.0/elastix-4.9.0-manual.pdf)
-  * [FAQ]()
+  * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
 * Miscellaneous
   * [Memory consumption in `transformix`](https://github.com/SuperElastix/elastix/wiki/Memory-consumption-in-transformix)
   * [Atlas generation using `elastix`](https://github.com/SuperElastix/elastix/wiki/Atlas-generation-using-elastix)
