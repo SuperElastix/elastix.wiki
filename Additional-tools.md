@@ -1,5 +1,3 @@
-# Additional tools #
-
 This page contains links to useful tools/scripts that provide additional functionality on top of `elastix`.
 
 Contributions of users are very much welcomed!
