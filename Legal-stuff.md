@@ -10,7 +10,7 @@ The software is distributed as open source, by a license approved by the [Open S
 ## Copyright Notice ##
 
 <pre>
-Copyright 2014 University Medical Center Utrecht and contributors
+Copyright University Medical Center Utrecht and contributors
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
