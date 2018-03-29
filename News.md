@@ -1,0 +1,26 @@
+* 2018-03-20: A new `elastix` version is available: version 4.9.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/4.9.0) on GitHub.
+
+* 2018-02-12: We are announcing the Continuous Registration Challenge (CRC), based on [SuperElastix](https://github.com/SuperElastix/SuperElastix)! The full announcement can be read on the [Google groups discussion board](https://groups.google.com/forum/#!category-topic/elastix-imageregistration/continuousregistration/0YrjtnF0vjY. Details on the challenge can be found at [grand-challenge.org](https://continuousregistration.grand-challenge.org/).
+
+* 2018-01-30: We just released version 1.0.0 of [SuperElastix](https://github.com/SuperElastix/SuperElastix)! It should be fully functional, and already incorporates `elastix`, NiftyReg, and parts of ITKv4 and ANTs. [We are curious what you think of it!](https://groups.google.com/forum/#!categories/elastix-imageregistration/superelastix)
+
+* 2018-01-26: We moved the mailing list to Google groups: https://groups.google.com/forum/#!forum/elastix-imageregistration. The old mailing list no longer functions.
+
+* 2017-05-22: We are happy to announce that `elastix` has now moved from http://svn.bigr.nl/elastix to its new home at https://github.com/SuperElastix/elastix. With this move, we hope to make the development process more transparent, and make it easier for all to get fixes, changes and features into `elastix`.
+
+* 2016-11-28: SimpleElastix v0.10.0 is out! This release includes SimpleITK v0.10.0 and improvements to the build system. `elastix` is now compiled only for float pixel type which makes compilation significantly faster and binaries smaller. A major pimple refactoring further speeds up compilation and makes SimpleElastix easier to include in other projects as all `elastix` headers are compiled into the library compilation unit. See release notes for a full list of changes at [this link](https://github.com/kaspermarstal/SimpleElastix/releases).<br>
+The new release can be downloaded [here](https://github.com/kaspermarstal/SimpleElastix) and installation instructions can be found in the [documentation](https://simpleelastix.readthedocs.io/GettingStarted.html).
+
+* 2016-05-11: A new version of SimpleElastix is available, see the list of changes at [GitHub](https://github.com/kaspermarstal/SimpleElastix/releases/tag/v0.9.1). The new release adds support for point sets, multiple fixed and moving images, initial transforms and more, bringing SimpleElastix on par with the command line version of `elastix`.
+
+* 2016-04-19: Our two papers on [SuperElastix](https://github.com/kaspermarstal/SuperElastix) and [SimpleElastix](https://github.com/kaspermarstal/SimpleElastix) are accepted for [WBIR](http://wbir2016.doc.ic.ac.uk/)! You can find them [here](http://elastix.isi.uu.nl/marius/publications/2016_c_WBIRb.php) and [here](http://elastix.isi.uu.nl/marius/publications/2016_c_WBIRa.php).
+
+* 2015-09-08: A new `elastix` version is available: version 4.8, see the [list of changes](http://elastix.isi.uu.nl/whatsnew_04_8.php).
+
+* 2015-07-14: A large scale evaluation performed with `elastix` by [Vlachopoulos _et al._](http://dx.doi.org/10.1118/1.4923170)
+
+* 2015-01-22: Denis Shamonin just merged his OpenCL work with the trunk. Checkout commit 4899! The work is described in [this paper](http://dx.doi.org/10.3389/fninf.2013.00050).
+
+* 2015-01-14: [Kasper Marstal](https://www.linkedin.com/in/kaspermarstal) created SimpleElastix, a fork of [SimpleITK](http://www.simpleitk.org/) that integrates `elastix` and `transformix`. It provides bindings for Python, Java, R, Ruby, Octave, Lua, Tcl and C#. SimpleElastix can be downloaded from the project's [GitHub page](https://github.com/kaspermarstal/SimpleElastix). Impressive work Kasper!
+
+
