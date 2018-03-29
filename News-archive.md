@@ -23,7 +23,7 @@
 * 2010-11-13: A new `elastix` version is available: version 4.4, see the [list of changes](http://elastix.isi.uu.nl/whatsnew_04_4.php). 
 
 * 2010-10-28: read access to `elastix` for everyone! Checkout:<br>
-  `svn co --username elastixguest --password elastixguest https://svn.bigr.nl/elastix/trunkpublic <mylocalpathtoelastix>`
+  <del>`svn co --username elastixguest --password elastixguest https://svn.bigr.nl/elastix/trunkpublic <mylocalpathtoelastix>`</del>
 
 * 2010-09-24: The image registration tutorial held at MICCAI 2010 was a success! Checkout [this link](http://campar.in.tum.de/DefRegTutorial/WebHome) for all presentations. 
 
