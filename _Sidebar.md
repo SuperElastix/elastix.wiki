@@ -12,6 +12,7 @@
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](http://elastix.isi.uu.nl/doxygen/index.html)
 * [News](https://github.com/SuperElastix/elastix/wiki/News)
+* [Legal stuff](https://github.com/SuperElastix/elastix/wiki/Legal-stuff)
 * Miscellaneous
   * [Additional tools](https://github.com/SuperElastix/elastix/wiki/Additional-tools)
   * [Atlas generation using `elastix`](https://github.com/SuperElastix/elastix/wiki/Atlas-generation-using-elastix)
