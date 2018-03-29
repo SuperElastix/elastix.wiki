@@ -11,6 +11,7 @@
   * [manual](https://github.com/SuperElastix/elastix/releases/download/4.9.0/elastix-4.9.0-manual.pdf)
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](http://elastix.isi.uu.nl/doxygen/index.html)
+  * [How to contribute](https://github.com/SuperElastix/elastix/blob/develop/CONTRIBUTING.md)
 * [News](https://github.com/SuperElastix/elastix/wiki/News)
 * [Legal stuff](https://github.com/SuperElastix/elastix/wiki/Legal-stuff)
 * Miscellaneous
