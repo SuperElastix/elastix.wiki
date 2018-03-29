@@ -12,35 +12,10 @@ This wiki currently contains some random information that may be useful.
 We may want to move the website here.
 
 
-- Home
-- Download binary releases
-- News
-- About
-  - What does elastix do (see also manual)
-  - How to use elastix (point to manual and SimpleElastix)
+
   - Pointer to parameter file database
-  - Authors
-  - How to cite elastix
-  - elastix usage
-    - A list of papers that use or cite `elastix`
-    - black duck for project statistics
-  - Acknowledgements
-- Do you have questions?
-  - manual
-  - FAQ
-  - mailing list
 - Legal stuff
 - Technical Documentation
   - doxygen
   - code structure
   - software ecosystem (github, how to contribute, cdash nightly dashboard, Travis-CI)
-- Random stuff
-  - Additional tools
-    - Atlas generation
-    - MeVisLab interface
-  - Memory consumption transformix
-
-
-### A list of papers that use or cite `elastix` ###
-
-Click [here](http://elastix.isi.uu.nl/about.php#googlesearchbar) to search on Google Scholar (TM) for papers that mention `elastix`, or [here](http://scholar.google.nl/scholar?oi=bibs&hl=nl&cites=8050482836954489563) for Google Scholar (TM) citations.
