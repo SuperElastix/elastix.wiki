@@ -4,6 +4,7 @@
   * [What is `elastix`?](https://github.com/SuperElastix/elastix/wiki/What-is-elastix)
   * [Getting started](https://github.com/SuperElastix/elastix/wiki/Getting-started)
   * [A brief history of time](https://github.com/SuperElastix/elastix/wiki/A-brief-history-of-time)
+  * [Parameter file database](http://elastix.bigr.nl/wiki/index.php/Parameter_file_database)
   * [How to cite `elastix` (components)](https://github.com/SuperElastix/elastix/wiki/How-to-cite-elastix-(components))
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * Documentation
