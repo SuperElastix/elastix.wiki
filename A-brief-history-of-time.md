@@ -9,3 +9,10 @@ Around 2008 / 2009 we became more and more aware `elastix` could be useful for a
 Major changes in the period 2008 - 2017 are that in 2008 (v3.9) we started to use statically linked components instead of dynamic. In 2009 we moved the svn repository from the ISI to a BIGR-hosted server and got the paper accepted. In 2010 (v4.4) we started including GPU accelerations using CUDA, and 4D groupwise registration was added by [Coert Metz](https://nl.linkedin.com/in/coertmetz). Only in 2011 we initiated nightly testing using [CDash](http://my.cdash.org/index.php?project=elastix). 2D/3D registration was contributed in v4.5 by [Martijn van der Bom](https://github.com/Bombatron). 2014 (v4.7) brought us multi-threading to the core parts of `elastix`, substantially accelerating the registration. Where `elastix` used to be a solely commandline driven program, a library interface was contributed by Chris Bouwman and improved by Coert Metz, yielding much better integration possibilities of `elastix` with other software. [Kasper Marstal](http://kaspermarstal.github.io/) created [SimpleElastix](https://simpleelastix.github.io/) in 2015, thereby making `elastix` natively available in many scripting languages. In v4.8 (2015) we switched to the more modern [Apache 2.0 license](http://opensource.org/licenses/Apache-2.0) and started using CLAs. OpenCL was also adopted in favor of CUDA, with a much more mature GPU offloading architecture.
 
 //Since 2014 elastix started to become adopted by companies (Philips, Quantib, Pie 
+
+
+### `elastix` repository statistics ###
+
+Just for fun, we generated a movie of the commit activities in the `elastix` svn repository from 6 September 2004 until 20 October 2009. The movie was generated using [Code Swarm](http://code.google.com/p/codeswarm) and can be downloaded from [here (high resolution)](http://elastix.isi.uu.nl/download/codeswarm_elastix.avi) or [here (low resolution)](http://elastix.isi.uu.nl/download/codeswarm_elastix_divx.avi).
+
+The ohloh project provides some more [statistics](https://www.ohloh.net/p/elastix_).
