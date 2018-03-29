@@ -8,3 +8,22 @@ To get started with `elastix` you can do the following:
 ### Mailing list ###
 
 You can subscribe to the `elastix-imageregistration` Google forum to stay informed about new developments of `elastix`, and to communicate with other users and the developers. You can participate via https://groups.google.com/forum/#!forum/elastix-imageregistration.
+
+### Useful links ###
+
+| what                | link |
+| :---                | :--- |
+| Google groups forum          | https://groups.google.com/forum/#!forum/elastix-imageregistration |
+| Wiki (old)                   | http://elastix.bigr.nl/wiki/index.php/Main_Page |
+| Wiki (new)                   | https://github.com/SuperElastix/elastix/wiki |
+| svn repository (deprecated)  | https://svn.bigr.nl/elastix/trunkpublic/ |
+| github repository (official) | https://github.com/SuperElastix/elastix |
+| C++ classes overview         | http://elastix.isi.uu.nl/doxygen/classes.html |
+| Dashboard                    | http://my.cdash.org/index.php?project=elastix |
+| Ohloh                        | https://www.ohloh.net/p/elastix_ |
+| | |
+| SimpleElastix                | http://simpleelastix.github.io/ |
+|                              | http://simpleelastix.readthedocs.io/ |
+|                              | https://github.com/SuperElastix/SimpleElastix |
+| SuperElastix                 | http://superelastix.readthedocs.io/ |
+|                              | https://github.com/SuperElastix/SuperElastix |
