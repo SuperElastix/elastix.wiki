@@ -1,4 +1,4 @@
-* 2014-10-29: `elastix` is adopted by the [Philips Imalytics workstation](http://www.philips.com/e/imalytics/productsnew/imalytics.html)! "elastix, the ultimate tool for multimodal image registration tasks". 
+* 2014-10-29: `elastix` is adopted by the [Philips Imalytics workstation](https://www.philips.com/a-w/imalytics/imalytics-homepage.html)! "elastix, the ultimate tool for multimodal image registration tasks". 
 
 * 2014-10-01: [Floris Berendsen](https://www.linkedin.com/in/florisberendsen) has started working on a brand new redesign of `elastix`! 
 
