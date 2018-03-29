@@ -11,11 +11,4 @@ The lead developers of elastix are [Stefan Klein](https://github.com/stefanklein
 This wiki currently contains some random information that may be useful.
 We may want to move the website here.
 
-
-
-  - Pointer to parameter file database
-- Legal stuff
-- Technical Documentation
-  - doxygen
-  - code structure
   - software ecosystem (github, how to contribute, cdash nightly dashboard, Travis-CI)
