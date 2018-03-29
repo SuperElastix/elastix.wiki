@@ -24,3 +24,4 @@ The new release can be downloaded [here](https://github.com/kaspermarstal/Simple
 * 2015-01-14: [Kasper Marstal](https://www.linkedin.com/in/kaspermarstal) created SimpleElastix, a fork of [SimpleITK](http://www.simpleitk.org/) that integrates `elastix` and `transformix`. It provides bindings for Python, Java, R, Ruby, Octave, Lua, Tcl and C#. SimpleElastix can be downloaded from the project's [GitHub page](https://github.com/kaspermarstal/SimpleElastix). Impressive work Kasper!
 
 
+**Older news can be found in the news archive.**
