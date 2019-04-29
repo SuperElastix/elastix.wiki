@@ -113,7 +113,7 @@ V. Delmon, S. Rit, R. Pinho and D. Sarrut, "Registration of sliding objects usin
   <code>(ASGDParameterEstimationMethod "DisplacementDistribution")</code><br>
   See also the doxygen documentation <a href="http://elastix.isi.uu.nl/doxygen/classitk_1_1AdaptiveStochasticGradientDescentOptimizer.html">here</a> and <a href="http://elastix.isi.uu.nl/doxygen/classelastix_1_1AdaptiveStochasticGradientDescent.html">here</a>.
 </td>
-<td>Y. Qiao, B. van Lew, B.P.F. Lelieveldt and M. Staring, "Fast Automatic Step Size Estimation for Gradient Descent Optimization of Image Registration", IEEE Transactions on Medical Imaging, February 2016. <a href="http://elastix.isi.uu.nl/marius/publications/2016_j_TMIa.php">download</a></td>
+<td>Y. Qiao, B. van Lew, B.P.F. Lelieveldt and M. Staring, "Fast Automatic Step Size Estimation for Gradient Descent Optimization of Image Registration", IEEE Transactions on Medical Imaging, vol. 35, no. 2, pp. 391 - 403, 2016. <a href="http://elastix.isi.uu.nl/marius/publications/2016_j_TMIa.php">download</a></td>
 </tr>
 
 <tr><td colspan="2">OpenCL-based components for accelerated registration</td></tr>
@@ -141,6 +141,15 @@ Y. Yin, E.A. Hoffman and C.L. Lin, "Mass preserving nonrigid registration of CT 
   <code>(Transform "RecursiveBSplineTransform")</code><br>
   <!--See also the doxygen documentation <a href="http://elastix.isi.uu.nl/doxygen/classitk_1_1GPUResampleImageFilter.html">here</a> and <a href="http://elastix.isi.uu.nl/doxygen/classelastix_1_1OpenCLResampler.html">here</a>. And also:<br>--></td>
 <td>W. Huizinga, S. Klein and D.H.J. Poot, "Fast Multidimensional B-spline Interpolation Using Template Metaprogramming," 6th International Workshop Biomedical Image Registration (WBIR), pp. 11-20, 2014. <a href="https://doi.org/10.1007/978-3-319-08554-8_2">download</a></td>
+</tr>
+
+<tr><td colspan="2">The preconditioned adaptive stochastic gradient descent method (PASGD)</td></tr>
+<tr><td>
+  <code>(Optimizer "PreconditionedStochasticGradientDescent")</code><br>
+  The <code>AdaGrad</code> optimizer was also implemented as part of this paper.
+  <!-- See also the doxygen documentation <a href="http://elastix.isi.uu.nl/doxygen/??">here</a> and <a href="http://elastix.isi.uu.nl/doxygen/??">here</a>.-->
+</td>
+<td>Y. Qiao, B.P.F. Lelieveldt, and M. Staring, "An efficient preconditioner for stochastic gradient descent optimization of image registration", IEEE Transactions on Medical Imaging, vol. , no. , pp. , 2019. <a href="https://doi.org/10.1109/TMI.2019.2897943">download</a></td>
 </tr>
 
 </table>
