@@ -1,3 +1,5 @@
+* 2019-10-22: A new `elastix` version is available: version 5.0.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.0.0) on GitHub.
+
 * 2018-03-20: A new `elastix` version is available: version 4.9.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/4.9.0) on GitHub.
 
 * 2018-02-12: We are announcing the Continuous Registration Challenge (CRC), based on [SuperElastix](https://github.com/SuperElastix/SuperElastix)! The full announcement can be read on the [Google groups discussion board](https://groups.google.com/forum/#!category-topic/elastix-imageregistration/continuousregistration/0YrjtnF0vjY. Details on the challenge can be found at [grand-challenge.org](https://continuousregistration.grand-challenge.org/).
