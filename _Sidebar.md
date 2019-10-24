@@ -8,7 +8,7 @@
   * [How to cite `elastix` (components)](https://github.com/SuperElastix/elastix/wiki/How-to-cite-elastix-(components))
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * Documentation
-  * [manual](https://github.com/SuperElastix/elastix/releases/download/4.9.0/elastix-4.9.0-manual.pdf)
+  * [manual](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](http://elastix.isi.uu.nl/doxygen/index.html)
   * [How to contribute](https://github.com/SuperElastix/elastix/blob/develop/CONTRIBUTING.md)
