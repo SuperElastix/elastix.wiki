@@ -14,7 +14,7 @@ Contributions of users are very much welcomed!
   Thanks to Andras Lasso, `elastix` is now available as a plug-in for [3DSlicer](https://www.slicer.org). If you download and install 3DSlicer then you can install the `elastix` extension from Slicer's extension manager by a few clicks.
 
 4. **Matlab interfaces**  
-  <!-- MS: I commented this out, since the toolbox is an old non-version controlled zip
+  <!-- MS: I commented this out, since the toolbox is an old non-version contr, a toolbox for rigid and nonrigid registration of imagesolled zip
   * _Toolbox by Pedro A. Valdes Hernandez_  
   A set of Matlab functions to call `elastix`, read, edit and write parameter files, etc. [[ Matlab_interface | Click here for wiki page]]
   -->
@@ -44,5 +44,10 @@ Contributions of users are very much welcomed!
   https://github.com/statismo/statismo-elastix  
   A small `elastix` user component that provides an interface to [`statismo`](https://github.com/statismo/statismo), an open source library for statistical shape modeling.  
   This allows to perform statistically constrained registration and atlas-based segmentation in elastix.
+
+8. **itk-elastix**
+  https://github.com/InsightSoftwareConsortium/ITKElastix
+  Provides an ITK Python interface to elastix, including binary Python packages
+  `pip install itk-elastix`.
 
 === Add your own tools here! ===
