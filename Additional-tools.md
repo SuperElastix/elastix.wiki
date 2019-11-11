@@ -48,6 +48,6 @@ Contributions of users are very much welcomed!
 8. **itk-elastix**
   https://github.com/InsightSoftwareConsortium/ITKElastix
   Provides an ITK Python interface to elastix, including binary Python packages
-  `pip install itk-elastix`.
+  `pip install itk-elastix`, `registered_image = itk.elastix_registration_method(fixed_image, moving_image)`.
 
 === Add your own tools here! ===
