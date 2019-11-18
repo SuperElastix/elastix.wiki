@@ -1,3 +1,6 @@
+* 2019-11-18: [Matt McCormick](https://github.com/thewtex) created simplified ITK python bindings for elastix! [GitHub](https://github.com/InsightSoftwareConsortium/ITKElastix) | [PyPI](https://pypi.org/project/itk-elastix/)
+<br>A simple `pip install itk-elastix` should do the trick.
+
 * 2019-10-22: A new `elastix` version is available: version 5.0.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.0.0) on GitHub.
 
 * 2018-03-20: A new `elastix` version is available: version 4.9.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/4.9.0) on GitHub.
