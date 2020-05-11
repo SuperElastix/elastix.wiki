@@ -13,7 +13,7 @@ At least with the ones that are used on the nightly dashboard: http://my.cdash.o
 
 ### Do you have a manual? ###
 
-[Yes!](https://github.com/SuperElastix/elastix/releases/download/4.9.0/elastix-4.9.0-manual.pdf)
+[Yes!](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
 
 ### `elastix` does not start on Windows and complains about missing libraries. ###
 
