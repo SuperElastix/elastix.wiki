@@ -20,7 +20,7 @@ Many of the `elastix` components were published in scientific journals. If you a
   <code>(NewSamplesEveryIteration "true")</code><br>
   See also the doxygen documentation <a href="https://elastix.lumc.nl/doxygen/classitk_1_1StandardGradientDescentOptimizer.html">here</a> and <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1StandardGradientDescent.html">here</a>.
 </td>
-<td>Stefan Klein, Marius Staring and Josien P.W. Pluim, "Evaluation of Optimization Methods for Nonrigid Medical Image Registration using Mutual Information and B-splines," IEEE Transactions on Image Processing, vol. 16, no. 12, pp. 2879 - 2890, December 2007. <a href="http://www.isi.uu.nl/Research/Publications/publicationview.php?id=1355">download</a></td>
+<td>Stefan Klein, Marius Staring and Josien P.W. Pluim, "Evaluation of Optimization Methods for Nonrigid Medical Image Registration using Mutual Information and B-splines," IEEE Transactions on Image Processing, vol. 16, no. 12, pp. 2879 - 2890, December 2007. <a href="http://dx.doi.org/10.1109/TIP.2007.909412">download</a></td>
 </tr>
 
 <tr><td colspan="2">The rigidity penalty term</td></tr>
@@ -28,7 +28,7 @@ Many of the `elastix` components were published in scientific journals. If you a
   <code>(Metric "SimilariyMetricOfChoice" "TransformRigidityPenalty")</code><br>
   See also the doxygen documentation <a href="https://elastix.lumc.nl/doxygen/classitk_1_1TransformRigidityPenaltyTerm.html">here</a> and <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1TransformRigidityPenalty.html">here</a>.
 </td>
-<td>Marius Staring, Stefan Klein and Josien P.W. Pluim, "A Rigidity Penalty Term for Nonrigid Registration," Medical Physics, vol. 34, no. 11, pp. 4098 - 4108, November 2007. <a href="http://www.isi.uu.nl/Research/Publications/publicationview.php?id=1350">download</a></td>
+<td>Marius Staring, Stefan Klein and Josien P.W. Pluim, "A Rigidity Penalty Term for Nonrigid Registration," Medical Physics, vol. 34, no. 11, pp. 4098 - 4108, November 2007. <a href="http://dx.doi.org/10.1118/1.2776236">download</a></td>
 </tr>
 
 <tr><td colspan="2">Higher order mutual information, implemented with <i>k</i>-nearest neighbour graphs</td></tr>
@@ -59,7 +59,7 @@ Many of the `elastix` components were published in scientific journals. If you a
   See also the doxygen documentation for the <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1AdvancedBSplineTransform.html">BSplineTransform</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1BSplineStackTransform.html">BSplineStackTransform</a> and <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1VarianceOverLastDimensionMetric.html">VarianceOverLastDimensionMetric</a>.
 </td>
 <td>
-<a href="http://www.bigr.nl/people/CoertMetz" target="_blank">C.T. Metz</a>, S. Klein, M. Schaap, T. van Walsum and W.J. Niessen, "Nonrigid registration of dynamic medical imaging data using nD+t B-splines and a groupwise optimization approach," Medical Image Analysis, vol. 15, no. 2, pp. 238 - 249, 2011. <a href="http://www.bigr.nl/website/index.php?page=publications&subpage=publication&id=613" target="_blank">download</a></td>
+<a href="http://www.bigr.nl/people/CoertMetz" target="_blank">C.T. Metz</a>, S. Klein, M. Schaap, T. van Walsum and W.J. Niessen, "Nonrigid registration of dynamic medical imaging data using nD+t B-splines and a groupwise optimization approach," Medical Image Analysis, vol. 15, no. 2, pp. 238 - 249, 2011. <a href="https://doi.org/10.1016/j.media.2010.10.003">download</a></td>
 </tr>
 
 <tr><td colspan="2">The corresponding point Euclidean distance metric</td></tr>
@@ -82,9 +82,9 @@ Many of the `elastix` components were published in scientific journals. If you a
   See also the doxygen documentation for <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1GradientDifferenceMetric.html">GradientDifference</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1NormalizedGradientCorrelationMetric.html">NormalizedGradientCorrelation</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1PatternIntensityMetric.html">PatternIntensity</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1RayCastResampleInterpolator.html">RayCastResampleInterpolator</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1RayCastInterpolator.html">RayCastInterpolator</a>, <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1Powell.html">Powell</a> and <a href="https://elastix.lumc.nl/doxygen/classelastix_1_1Simplex.html">Simplex</a>.
 </td>
 <td>
-<a href="http://www.linkedin.com/pub/martijn-van-der-bom/14/284/192">I.M.J. van der Bom</a>, "2D-3D Image Registration in Diagnostic and Interventional X-ray Imaging", Utrecht University, The Netherlands, December 2010. <a href="http://www.isi.uu.nl/Research/Publications/publicationview.php?id=1888">download</a>
+<a href="http://www.linkedin.com/pub/martijn-van-der-bom/14/284/192">I.M.J. van der Bom</a>, "2D-3D Image Registration in Diagnostic and Interventional X-ray Imaging", Utrecht University, The Netherlands, December 2010. <a href="http://dspace.library.uu.nl/handle/1874/188605">download</a>
 <br><br>
-I.M.J. van der Bom, S. Klein, M. Staring, R. Homan, L.W. Bartels, J.P.W. Pluim, "Evaluation of optimization methods for intensity-based 2D-3D registration in X-ray guided interventions", in: SPIE Medical Imaging: Image Processing, SPIE Press, vol. 7962, pp. 796223-1 - 796223-15, 2011. <a href="http://www.isi.uu.nl/Research/Publications/publicationview.php?id=2015">download</a>
+I.M.J. van der Bom, S. Klein, M. Staring, R. Homan, L.W. Bartels, J.P.W. Pluim, "Evaluation of optimization methods for intensity-based 2D-3D registration in X-ray guided interventions", in: SPIE Medical Imaging: Image Processing, SPIE Press, vol. 7962, pp. 796223-1 - 796223-15, 2011. <a href="http://dx.doi.org/10.1117/12.877655">download</a>
 </td>
 </tr>
 
