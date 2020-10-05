@@ -1,3 +1,5 @@
+* 2020-08-01: We received funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/awards-3-8-million-open-source-software-projects-essential-science/) to [o.a. improve the python interface](https://chanzuckerberg.com/eoss/proposals/open-source-image-registration-the-elastix-toolbox/) of `elastix`!
+
 * 2020-05-11: `elastix` has moved to a new website https://elastix.lumc.nl/ !
 
 * 2019-11-18: [Matt McCormick](https://github.com/thewtex) created simplified ITK python bindings for elastix! [GitHub](https://github.com/InsightSoftwareConsortium/ITKElastix) | [PyPI](https://pypi.org/project/itk-elastix/)
