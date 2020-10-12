@@ -12,6 +12,7 @@
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](https://elastix.lumc.nl/doxygen/index.html)
   * [How to contribute](https://github.com/SuperElastix/elastix/blob/develop/CONTRIBUTING.md)
+  * [Code of conduct](https://github.com/SuperElastix/elastix/blob/develop/CODE_OF_CONDUCT.md)
 * [News](https://github.com/SuperElastix/elastix/wiki/News)
 * [Legal stuff](https://github.com/SuperElastix/elastix/wiki/Legal-stuff)
 * Miscellaneous
