@@ -1,4 +1,7 @@
+* 2020-11-03: We released a Model Zoo to replace the `elastix` parameter file database: https://elastix.lumc.nl/modelzoo.
+
 * 2020-10-05: A new `elastix` version is available: version 5.0.1, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.0.1) on GitHub.
+
 * 2020-08-01: We received funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/awards-3-8-million-open-source-software-projects-essential-science/) to [o.a. improve the python interface](https://chanzuckerberg.com/eoss/proposals/open-source-image-registration-the-elastix-toolbox/) of `elastix`!
 
 * 2020-05-11: `elastix` has moved to a new website https://elastix.lumc.nl/ !
