@@ -17,7 +17,7 @@ At least with the ones that are used on the nightly dashboard: http://my.cdash.o
 
 ### `elastix` does not start on Windows and complains about missing libraries. ###
 
-On some Windows systems it might be necessary to install the Microsoft Visual C++ Redistributable Package. Depending on the `elastix` version you are using it may be the one for [MSVS 2008 (x64)](http://www.microsoft.com/en-pk/download/details.aspx?id=15336), for [MSVS 2010 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=14632), for [MSVS 2012 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=30679), or [MSVS 2015 (x64)](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Redistributable packages for x86 or for other MSVS compiler versions are also available on that website.
+On some Windows systems it might be necessary to install the Microsoft Visual C++ Redistributable Package. Depending on the `elastix` version you are using it may be the one for [MSVS 2008 (x64)](http://www.microsoft.com/en-pk/download/details.aspx?id=15336), for [MSVS 2010 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=14632), for [MSVS 2012 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=30679), or [MSVS 2015 (x64)](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Redistributable packages for x86 or for other MSVS compiler versions are also available on that website, via [this link](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
 
 The error message may be something like:
 
