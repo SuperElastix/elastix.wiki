@@ -1,3 +1,5 @@
+* 2021-02-17: `elastix` is now available via DockerHub: https://hub.docker.com/r/superelastix/elastix
+
 * 2020-11-03: We released a Model Zoo to replace the `elastix` parameter file database: https://elastix.lumc.nl/modelzoo.
 
 * 2020-10-05: A new `elastix` version is available: version 5.0.1, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.0.1) on GitHub.
