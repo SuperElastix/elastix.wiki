@@ -6,6 +6,9 @@ If you use `elastix` anywhere we would appreciate if you cite the following arti
 
 - D.P. Shamonin, E.E. Bron, B.P.F. Lelieveldt, M. Smits, S. Klein and M. Staring, "Fast Parallel Image Registration on CPU and GPU for Diagnostic Classification of Alzheimer’s Disease", Frontiers in Neuroinformatics, vol. 7, no. 50, pp. 1-15, January 2014. [download](https://elastix.lumc.nl/marius/publications/2014_j_FNI.php) [doi](http://dx.doi.org/10.3389/fninf.2013.00050) [citations](https://scholar.google.nl/scholar?oi=bibs&hl=en&cites=2065624703026234179&as_sdt=5)
 
+The reference for `SimpleElastix` is
+- K. Marstal, F. Berendsen, M. Staring and S. Klein, "SimpleElastix: A user-friendly, multi-lingual library for medical image registration," International Workshop on Biomedical Image Registration (WBIR), IEEE Conference on Computer Vision and Pattern Recognition Workshops, pp. 574 - 582, July 2016. [download](https://elastix.lumc.nl/marius/publications/2016_c_WBIRa.php) [doi](http://dx.doi.org/10.1109/CVPRW.2016.78) [citations](https://scholar.google.nl/scholar?oi=bibs&hl=nl&cites=13590284157233640890&as_sdt=5)
+
 ## `elastix` components ##
 
 Many of the `elastix` components were published in scientific journals. If you are using them, here you can find the appropriate citation:
