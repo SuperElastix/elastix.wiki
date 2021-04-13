@@ -9,7 +9,7 @@
 
 ### With what compilers does elastix work? ###
 
-At least with the ones that are used on the nightly dashboard: http://my.cdash.org/index.php?project=elastix. Currently (2013), these include Microsoft Visual C++ 2008 and 2010 on Windows and gcc 4.x and clang 3.3+ on Linux 64bit or on Mac OS X. The underlying ITK code works with numerous compilers.
+At least with the ones that are used on the nightly dashboard: https://my.cdash.org/index.php?project=elastix. Currently (2013), these include Microsoft Visual C++ 2008 and 2010 on Windows and gcc 4.x and clang 3.3+ on Linux 64bit or on Mac OS X. The underlying ITK code works with numerous compilers.
 
 ### Do you have a manual? ###
 
