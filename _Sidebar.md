@@ -9,6 +9,7 @@
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * Documentation
   * [manual](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
+  * [Python example notebooks](https://github.com/InsightSoftwareConsortium/ITKElastix/tree/master/examples)
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](https://elastix.lumc.nl/doxygen/index.html)
   * [How to contribute](https://github.com/SuperElastix/elastix/blob/develop/CONTRIBUTING.md)
