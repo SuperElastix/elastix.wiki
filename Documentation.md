@@ -1,3 +1,21 @@
+### Project Overview ###
+
+elastix was originally created as a command line tool to aid image registration, but nowadays many sub-projects and wraps of elastix, that make the toolbox available in other languages or in a GUI, exist.
+This was done to accommodate users of various programming and non-programming backgrounds within the image registration community. 
+These sub-projects, their programming language and the way of installation are:
+
+  * `elastix`: command tool and c++ library, latest binaries on [GitHub Release page](https://github.com/SuperElastix/elastix/releases)
+  * `ITKElastix`: Python, available on [Pypi](https://pypi.org/project/itk-elastix/)
+  * `SimpleElastix`: Python, Java, R, Ruby, Octave, Lua, Tcl and C#, for compilation and installation see [SimpleElastix docs](https://simpleelastix.readthedocs.io/)
+  * `elastix docker image`: Docker image, available on [DockerHub](https://hub.docker.com/r/superelastix/elastix)
+
+and for non-coders:
+  * `elastix_napari`: Napari plugin, available on [Pypi](https://pypi.org/project/elastix-napari/)
+
+
+
+### Getting Started ###
+
 To get started with `elastix` you can do the following:
 
 * Check out the example of usage: [elastix-4.9.0-example.zip](http://elastix.isi.uu.nl/download/elastix-4.9.0-example.zip)
@@ -30,3 +48,5 @@ You can subscribe to the `elastix-imageregistration` Google forum to stay inform
 | SuperElastix                 | http://superelastix.readthedocs.io/ |
 |                              | https://github.com/SuperElastix/SuperElastix |
 | DockerHub                    | https://hub.docker.com/r/superelastix/elastix |
+| Napari Plugin                | https://github.com/SuperElastix/elastix_napari |
+|                              | https://pypi.org/project/elastix-napari |
