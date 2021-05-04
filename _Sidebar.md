@@ -2,12 +2,11 @@
 * [Download](https://github.com/SuperElastix/elastix/releases)
 * About
   * [What is `elastix`?](https://github.com/SuperElastix/elastix/wiki/What-is-elastix)
-  * [Getting started](https://github.com/SuperElastix/elastix/wiki/Getting-started)
   * [A brief history of time](https://github.com/SuperElastix/elastix/wiki/A-brief-history-of-time)
   * [Model Zoo](https://elastix.lumc.nl/modelzoo)
   * [How to cite `elastix` (components)](https://github.com/SuperElastix/elastix/wiki/How-to-cite-elastix-(components))
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
-* Documentation
+* [Documentation](https://github.com/SuperElastix/elastix/wiki/Getting-started)
   * [manual](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
   * [Python example notebooks](https://github.com/InsightSoftwareConsortium/ITKElastix/tree/master/examples)
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
