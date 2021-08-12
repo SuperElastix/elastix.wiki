@@ -37,7 +37,7 @@ You can subscribe to the `elastix-imageregistration` Google forum to stay inform
 | Wiki                         | https://github.com/SuperElastix/elastix/wiki |
 | Model Zoo                    | https://elastix.lumc.nl/modelzoo/ |
 | C++ classes overview         | https://elastix.lumc.nl/doxygen/classes.html |
-| Dashboard                    | http://my.cdash.org/index.php?project=elastix |
+| Dashboard                    | https://my.cdash.org/index.php?project=elastix |
 | Ohloh                        | https://www.ohloh.net/p/elastix_ |
 | | |
 | ITKElastix                   | https://github.com/InsightSoftwareConsortium/ITKElastix |
