@@ -1,3 +1,5 @@
+* 2021-09-01: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/czi-awards-16-million-for-foundational-open-source-software-tools-essential-to-biomedicine/) to further enhance `elastix`!
+
 * 2021-02-17: `elastix` is now available via DockerHub: https://hub.docker.com/r/superelastix/elastix
 
 * 2020-11-03: We released a Model Zoo to replace the `elastix` parameter file database: https://elastix.lumc.nl/modelzoo.
