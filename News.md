@@ -4,13 +4,13 @@
 
 * 2021-02-17: `elastix` is now available via DockerHub: https://hub.docker.com/r/superelastix/elastix
 
-* 2020-11-03: We released a Model Zoo to replace the `elastix` parameter file database: https://elastix.lumc.nl/modelzoo.
+* 2020-11-03: We released a Model Zoo to replace the `elastix` parameter file database: https://elastix.dev/modelzoo.
 
 * 2020-10-05: A new `elastix` version is available: version 5.0.1, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.0.1) on GitHub.
 
 * 2020-08-01: We received funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/awards-3-8-million-open-source-software-projects-essential-science/) to [o.a. improve the python interface](https://chanzuckerberg.com/eoss/proposals/open-source-image-registration-the-elastix-toolbox/) of `elastix`!
 
-* 2020-05-11: `elastix` has moved to a new website https://elastix.lumc.nl/ !
+* 2020-05-11: `elastix` has moved to a new website https://elastix.dev/ !
 
 * 2019-11-18: [Matt McCormick](https://github.com/thewtex) created simplified ITK python bindings for elastix! [GitHub](https://github.com/InsightSoftwareConsortium/ITKElastix) | [PyPI](https://pypi.org/project/itk-elastix/)
 <br>A simple `pip install itk-elastix` should do the trick.
@@ -32,9 +32,9 @@ The new release can be downloaded [here](https://github.com/kaspermarstal/Simple
 
 * 2016-05-11: A new version of SimpleElastix is available, see the list of changes at [GitHub](https://github.com/kaspermarstal/SimpleElastix/releases/tag/v0.9.1). The new release adds support for point sets, multiple fixed and moving images, initial transforms and more, bringing SimpleElastix on par with the command line version of `elastix`.
 
-* 2016-04-19: Our two papers on [SuperElastix](https://github.com/kaspermarstal/SuperElastix) and [SimpleElastix](https://github.com/kaspermarstal/SimpleElastix) are accepted for [WBIR](http://wbir2016.doc.ic.ac.uk/)! You can find them [here](https://elastix.lumc.nl/marius/publications/2016_c_WBIRb.php) and [here](https://elastix.lumc.nl/marius/publications/2016_c_WBIRa.php).
+* 2016-04-19: Our two papers on [SuperElastix](https://github.com/kaspermarstal/SuperElastix) and [SimpleElastix](https://github.com/kaspermarstal/SimpleElastix) are accepted for [WBIR](http://wbir2016.doc.ic.ac.uk/)! You can find them [here](https://elastix.dev/marius/publications/2016_c_WBIRb.php) and [here](https://elastix.dev/marius/publications/2016_c_WBIRa.php).
 
-* 2015-09-08: A new `elastix` version is available: version 4.8, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_8.php).
+* 2015-09-08: A new `elastix` version is available: version 4.8, see the [list of changes](https://elastix.dev/whatsnew_04_8.php).
 
 * 2015-07-14: A large scale evaluation performed with `elastix` by [Vlachopoulos _et al._](http://dx.doi.org/10.1118/1.4923170)
 

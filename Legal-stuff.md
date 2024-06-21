@@ -4,7 +4,7 @@ The software is distributed as open source, by a license approved by the [Open S
 
 * For versions of `elastix` from 4.8: [click here](https://github.com/SuperElastix/elastix/blob/develop/LICENSE)<br>
   This is an open-source [Apache 2.0 license](http://www.opensource.org/licenses/Apache-2.0), approved by OSI. It allows unrestricted use, including use in commercial products.
-* For versions of `elastix` prior to 4.8: [click here](https://elastix.lumc.nl/copyright_BSD.php)<br>
+* For versions of `elastix` prior to 4.8: [click here](https://elastix.dev/copyright_BSD.php)<br>
   This is an open-source [BSD license](http://www.opensource.org/licenses/BSD-3-Clause), approved by OSI. It allows unrestricted use, including use in commercial products.
 
 ## Copyright Notice ##

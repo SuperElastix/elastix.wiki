@@ -2,9 +2,9 @@
 
 * 2014-10-01: [Floris Berendsen](https://www.linkedin.com/in/florisberendsen) has started working on a brand new redesign of `elastix`! 
 
-* 2014-02-24: <del>We have open positions for a new image registration project related to `elastix`! We need two PhD students, a postdoctoral researcher and a scientific programmer. See [this flyer](https://elastix.lumc.nl/download/STWproject_elastix.pdf) for more information.</del>
+* 2014-02-24: <del>We have open positions for a new image registration project related to `elastix`! We need two PhD students, a postdoctoral researcher and a scientific programmer. See [this flyer](https://elastix.dev/download/STWproject_elastix.pdf) for more information.</del>
 
-* 2014-02-12: A new `elastix` version is available: version 4.7, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_7.php). 
+* 2014-02-12: A new `elastix` version is available: version 4.7, see the [list of changes](https://elastix.dev/whatsnew_04_7.php). 
 
 * 2014-02-11: We received a large grant from the [Dutch Technology Foundation](http://www.stw.nl/) that enables us to continue working on `elastix`! 
 
@@ -12,15 +12,15 @@
 
 * 2012-12-18: We submitted a paper to the Insight Journal about an OpenCL implementation that computes the Gaussian pyramids and resampler on the GPU: [link](http://hdl.handle.net/10380/3393). 
 
-* 2012-08-21: A new `elastix` version is available: version 4.6, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_6.php). 
+* 2012-08-21: A new `elastix` version is available: version 4.6, see the [list of changes](https://elastix.dev/whatsnew_04_6.php). 
 
 * 2011-11-14: Steve M. Robbins provides a number of Linux (Debian) `elastix` packages, both 32bit and 64bit: [click here](http://packages.debian.org/sid/elastix). 
 
-* 2011-09-12: A new `elastix` version is available: version 4.5, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_5.php). 
+* 2011-09-12: A new `elastix` version is available: version 4.5, see the [list of changes](https://elastix.dev/whatsnew_04_5.php). 
 
 * 2011-01-06: `elastix` is now nightly tested on a public dashboard! See http://my.cdash.org/index.php?project=elastix. 
 
-* 2010-11-13: A new `elastix` version is available: version 4.4, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_4.php). 
+* 2010-11-13: A new `elastix` version is available: version 4.4, see the [list of changes](https://elastix.dev/whatsnew_04_4.php). 
 
 * 2010-10-28: read access to `elastix` for everyone! Checkout:<br>
   <del>`svn co --username elastixguest --password elastixguest https://svn.bigr.nl/elastix/trunkpublic <mylocalpathtoelastix>`</del>
@@ -33,11 +33,11 @@
 
 * 2010-04-02: Darko Zikic (&co) organises a [tutorial](http://campar.in.tum.de/DefRegTutorial/WebHome) on intensity-based nonrigid image registration at [MICCAI2010](http://www.miccai2010.org) in Beijing. We (Marius and Stefan) will give lectures as well. Check the [announcement](http://campar.in.tum.de/DefRegTutorial/WebHome), and subscribe if you are interested! 
 
-* 2010-01-07: A new `elastix` version is available: version 4.3, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_3.php). 
+* 2010-01-07: A new `elastix` version is available: version 4.3, see the [list of changes](https://elastix.dev/whatsnew_04_3.php). 
 
-* 2010-01-04: The paper "_`elastix`: A Toolbox for Intensity-Based Medical Image Registration_" has been published in IEEE TMI, see [here](http://dx.doi.org/10.1109/TMI.2009.2035616) or [here](https://elastix.lumc.nl/marius/publications/2010_j_TMI.php). 
+* 2010-01-04: The paper "_`elastix`: A Toolbox for Intensity-Based Medical Image Registration_" has been published in IEEE TMI, see [here](http://dx.doi.org/10.1109/TMI.2009.2035616) or [here](https://elastix.dev/marius/publications/2010_j_TMI.php). 
 
-* 2009-10-22: A paper describing `elastix` has been accepted for publication in IEEE Transactions on Medical Imaging! Click [here](https://elastix.lumc.nl/download/ElastixArticleIEEETMIpreprint.pdf) for a preprint. 
+* 2009-10-22: A paper describing `elastix` has been accepted for publication in IEEE Transactions on Medical Imaging! Click [here](https://elastix.dev/download/ElastixArticleIEEETMIpreprint.pdf) for a preprint. 
 
 * 2009-08-31: Mac OS X binaries are available for `elastix` 4.2! 
 
@@ -45,15 +45,15 @@
 
 * 2009-08-20: The Windows binaries of version 4.2 did not include `jpeg62.dll` and `zlib1.dll`. This has been fixed now, so re-download the Windows binaries if you experienced problems when loading `elastix` 4.2. Thanks to Ganesh Khedoe who reported the bug. 
 
-* 2009-08-14: A new `elastix` version is available: version 4.2, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_2.php). 
+* 2009-08-14: A new `elastix` version is available: version 4.2, see the [list of changes](https://elastix.dev/whatsnew_04_2.php). 
 
 * 2009-05-07: The `elastix` svn repository has been moved to https://svn.bigr.nl/elastix. 
 
 * 2009-05-06: We created a [wiki](http://elastix.bigr.nl/wiki) with a parameter file database. Everyone is invited to upload their own successful `elastix` configurations. 
 
-* 2009-04-29: It is now possible to download previous `elastix` releases, see [Download](https://elastix.lumc.nl/download.php). 
+* 2009-04-29: It is now possible to download previous `elastix` releases, see [Download](https://elastix.dev/download.php). 
 
-* 2009-04-14: A new `elastix` version is available: version 4.1, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_1.php). 
+* 2009-04-14: A new `elastix` version is available: version 4.1, see the [list of changes](https://elastix.dev/whatsnew_04_1.php). 
 
 * 2009-04-14: We created a [mailing list](http://lists.bigr.nl/mailman/listinfo/elastix). Subscribe to this list if you want to stay informed about new developments of `elastix`, and to communicate with other users and the developers. 
 
@@ -63,7 +63,7 @@
 
 * 2008-10-08: The version 4.0 source code zip/tar was incomplete. A directory was missing, which caused compilation errors. This has been fixed now, so please download the sources again if you experienced this problem. 
 
-* 2008-10-02: A new `elastix` version is available: version 4.0, see the [list of changes](https://elastix.lumc.nl/whatsnew_04_0.php). 
+* 2008-10-02: A new `elastix` version is available: version 4.0, see the [list of changes](https://elastix.dev/whatsnew_04_0.php). 
 
 * 2008-07-09: The B-spline helper classes were submitted to the [Insight Journal](http://www.insight-journal.org/browse/publication/272). 
 
@@ -71,13 +71,13 @@
 
 * 2008-04-21: `elastix` is moved from CVS to an SVN repository. 
 
-* 2008-04-16: A new `elastix` version is available: version 3.9, see the [list of changes](https://elastix.lumc.nl/whatsnew_03_9.php). 
+* 2008-04-16: A new `elastix` version is available: version 3.9, see the [list of changes](https://elastix.dev/whatsnew_03_9.php). 
 
 * 2008-04-15: As you may have noticed, the `elastix` website has a new home: http://isi.uu.nl. Please update your bookmarks! 
 
 * 2008-03-21: We have written a manual for `elastix`, see [this link]( https://github.com/SuperElastix/elastix/releases/download/4.9.0/elastix-4.9.0-manual.pdf). 
 
-* 2007-12-03: A new `elastix` version is available: version 3.8, see the [list of changes](https://elastix.lumc.nl/whatsnew_03_8.php). 
+* 2007-12-03: A new `elastix` version is available: version 3.8, see the [list of changes](https://elastix.dev/whatsnew_03_8.php). 
 
 * 2007-01-19: A new `elastix` version is available: version 3.7. 
 

@@ -9,6 +9,6 @@ On Windows, it consists of the following steps:
 - Within Doxywizard, open the "doxyfile.out" file from `<elastix-build-directory>/help`, get to the Run tab page and click "Run doxygen". Wait until it is finished. Warnings may be ignored.
 - The doxygen generated HTML should be at `<elastix-build-directory>/help`
 
-These steps were take to produce the HTML files at https://elastix.lumc.nl/doxygen/
+These steps were take to produce the HTML files at https://elastix.dev/doxygen/
 
  
