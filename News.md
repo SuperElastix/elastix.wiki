@@ -23,7 +23,7 @@
 
 * 2018-03-20: A new `elastix` version is available: version 4.9.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/4.9.0) on GitHub.
 
-* 2018-02-12: We are announcing the Continuous Registration Challenge (CRC), based on [SuperElastix](https://github.com/SuperElastix/SuperElastix)! The full announcement can be read on the [Google groups discussion board](https://groups.google.com/forum/#!category-topic/elastix-imageregistration/continuousregistration/0YrjtnF0vjY. Details on the challenge can be found at [grand-challenge.org](https://continuousregistration.grand-challenge.org/).
+* 2018-02-12: We are announcing the Continuous Registration Challenge (CRC), based on [SuperElastix](https://github.com/SuperElastix/SuperElastix)! The full announcement can be read on the [Google groups discussion board](https://groups.google.com/g/elastix-imageregistration/c/0YrjtnF0vjY). Details on the challenge can be found at [grand-challenge.org](https://continuousregistration.grand-challenge.org/).
 
 * 2018-01-30: We just released version 1.0.0 of [SuperElastix](https://github.com/SuperElastix/SuperElastix)! It should be fully functional, and already incorporates `elastix`, NiftyReg, and parts of ITKv4 and ANTs. [We are curious what you think of it!](https://groups.google.com/forum/#!categories/elastix-imageregistration/superelastix)
 
