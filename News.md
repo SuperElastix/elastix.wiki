@@ -1,3 +1,5 @@
+* 2024-06-27: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/eoss/proposals/?cycle=6) to further enhance `elastix`!
+
 * 2023-01-16: A new `elastix` version is available: version 5.1.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.1.0) on GitHub.
 
 * 2021-09-01: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/czi-awards-16-million-for-foundational-open-source-software-tools-essential-to-biomedicine/) to further enhance `elastix`!
