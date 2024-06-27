@@ -1,5 +1,7 @@
 * 2024-06-27: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/eoss/proposals/?cycle=6) to further enhance `elastix`!
 
+* 2024-06-25: `elastix` has moved to a new website https://elastix.dev/ !
+
 * 2023-01-16: A new `elastix` version is available: version 5.1.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.1.0) on GitHub.
 
 * 2021-09-01: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/czi-awards-16-million-for-foundational-open-source-software-tools-essential-to-biomedicine/) to further enhance `elastix`!
@@ -12,7 +14,7 @@
 
 * 2020-08-01: We received funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/newsroom/awards-3-8-million-open-source-software-projects-essential-science/) to [o.a. improve the python interface](https://chanzuckerberg.com/eoss/proposals/open-source-image-registration-the-elastix-toolbox/) of `elastix`!
 
-* 2020-05-11: `elastix` has moved to a new website https://elastix.dev/ !
+* 2020-05-11: `elastix` has moved to a new website ~~`https://elastix.lumc.nl/`~~ !
 
 * 2019-11-18: [Matt McCormick](https://github.com/thewtex) created simplified ITK python bindings for elastix! [GitHub](https://github.com/InsightSoftwareConsortium/ITKElastix) | [PyPI](https://pypi.org/project/itk-elastix/)
 <br>A simple `pip install itk-elastix` should do the trick.
