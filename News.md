@@ -1,3 +1,5 @@
+* 2024-07-18: A new `elastix` version is available: version 5.2.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.2.0) on GitHub.
+
 * 2024-06-27: We received new funding from the [Chan Zuckerberg Initiative](https://chanzuckerberg.com/eoss/proposals/?cycle=6) to further enhance `elastix`!
 
 * 2024-06-25: `elastix` has moved to a new website https://elastix.dev/ !
