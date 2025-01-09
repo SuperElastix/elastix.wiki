@@ -19,7 +19,7 @@ and for non-coders:
 To get started with `elastix` you can do the following:
 
 * Check out the example of usage: [elastix-4.9.0-example.zip](http://elastix.isi.uu.nl/download/elastix-4.9.0-example.zip)
-* Check out the [manual](https://github.com/SuperElastix/elastix/releases/download/5.0.1/elastix-5.0.1-manual.pdf). It will tell you about the technique of image registration and informs about the structure and use of `elastix`. Chapter 5 gives some general advice on how to tune the registration for a specific application.
+* Check out the [manual](https://github.com/SuperElastix/elastix/releases/download/5.2.0/elastix-5.2.0-manual.pdf). It will tell you about the technique of image registration and informs about the structure and use of `elastix`. Chapter 5 gives some general advice on how to tune the registration for a specific application.
 * A list of parameters that can be specified in the parameter file can be found [here](https://elastix.dev/doxygen/pages.html).
 * Also check out the [Model Zoo](https://elastix.dev/modelzoo/). There you can find a growing list of parameter files that were successfully applied in applications of `elastix` users. Maybe you can find a problem similar to your own!
 
