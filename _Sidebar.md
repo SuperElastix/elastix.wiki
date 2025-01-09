@@ -7,7 +7,7 @@
   * [How to cite `elastix` (components)](https://github.com/SuperElastix/elastix/wiki/How-to-cite-elastix-(components))
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * [Documentation](https://github.com/SuperElastix/elastix/wiki/Documentation)
-  * [manual](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
+  * [manual](https://github.com/SuperElastix/elastix/releases/download/5.2.0/elastix-5.2.0-manual.pdf)
   * [Python example notebooks](https://github.com/InsightSoftwareConsortium/ITKElastix/tree/master/examples)
   * [FAQ](https://github.com/SuperElastix/elastix/wiki/FAQ)
   * [doxygen](https://elastix.dev/doxygen/index.html)
