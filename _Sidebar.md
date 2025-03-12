@@ -3,7 +3,7 @@
 * About
   * [What is `elastix`?](https://github.com/SuperElastix/elastix/wiki/What-is-elastix)
   * [A brief history of time](https://github.com/SuperElastix/elastix/wiki/A-brief-history-of-time)
-  * [Model Zoo](https://elastix.dev/modelzoo)
+  * [Model Zoo](https://lkeb.ml/modelzoo/)
   * [How to cite `elastix` (components)](https://github.com/SuperElastix/elastix/wiki/How-to-cite-elastix-(components))
   * [Acknowledgements](https://github.com/SuperElastix/elastix/wiki/Acknowledgements)
 * [Documentation](https://github.com/SuperElastix/elastix/wiki/Documentation)
