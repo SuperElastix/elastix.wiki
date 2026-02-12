@@ -9,15 +9,15 @@
 
 ### With what compilers does elastix work? ###
 
-At least with the ones that are used on the nightly dashboard: https://my.cdash.org/index.php?project=elastix. Currently (2013), these include Microsoft Visual C++ 2008 and 2010 on Windows and gcc 4.x and clang 3.3+ on Linux 64bit or on Mac OS X. The underlying ITK code works with numerous compilers.
+At least with the ones that are used on the dashboard https://my.cdash.org/index.php?project=elastix and on the CI: https://github.com/SuperElastix/elastix/actions . The underlying ITK code works with numerous compilers.
 
 ### Do you have a manual? ###
 
-[Yes!](https://github.com/SuperElastix/elastix/releases/download/5.0.0/elastix-5.0.0-manual.pdf)
+[Yes!](https://github.com/SuperElastix/elastix/releases/download/5.3.0/elastix-5.3.0-manual.pdf)
 
 ### `elastix` does not start on Windows and complains about missing libraries. ###
 
-On some Windows systems it might be necessary to install the Microsoft Visual C++ Redistributable Package. Depending on the `elastix` version you are using it may be the one for [MSVS 2008 (x64)](http://www.microsoft.com/en-pk/download/details.aspx?id=15336), for [MSVS 2010 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=14632), for [MSVS 2012 (x64)](http://www.microsoft.com/en-us/download/details.aspx?id=30679), or [MSVS 2015 (x64)](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Redistributable packages for x86 or for other MSVS compiler versions are also available on that website, via [this link](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
+On some Windows systems it might be necessary to install the Microsoft Visual C++ Redistributable Package, which can be downloaded from https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist . The appropriate version of the Visual C++ Redistributable depends on the `elastix` version you are using.
 
 The error message may be something like:
 
