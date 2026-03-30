@@ -1,3 +1,5 @@
+* 2026-03-30: A new `elastix` version is available: version 5.3.1, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.3.1) on GitHub.
+
 * 2026-02-27: A new `elastix` version is available: version 5.3.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.3.0) on GitHub.
 
 * 2024-07-18: A new `elastix` version is available: version 5.2.0, see the [Release notes](https://github.com/SuperElastix/elastix/releases/tag/5.2.0) on GitHub.
