@@ -14,6 +14,7 @@
   * [How to build Doxygen documentation](https://github.com/SuperElastix/elastix/wiki/How-to-build-Doxygen-documentation-from-elastix-source-code)
   * [How to contribute](https://github.com/SuperElastix/elastix/blob/develop/CONTRIBUTING.md)
   * [Code of conduct](https://github.com/SuperElastix/elastix/blob/develop/CODE_OF_CONDUCT.md)
+  * [Other resources on image registration](https://github.com/SuperElastix/elastix/wiki/Other-resources-on-image-registration)
 * [News](https://github.com/SuperElastix/elastix/wiki/News)
 * [Legal stuff](https://github.com/SuperElastix/elastix/wiki/Legal-stuff)
 * Miscellaneous
